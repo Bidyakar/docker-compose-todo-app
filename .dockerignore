@@ -1,0 +1,12 @@
+.git
+.vscode
+.venv
+**/.venv
+node_modules
+**/node_modules
+__pycache__
+**/__pycache__
+*.py[cod]
+.env
+.DS_Store
+npm-debug.log*
